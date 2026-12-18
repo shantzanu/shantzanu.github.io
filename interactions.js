@@ -135,16 +135,18 @@
   function initPass() {
     const face = one('.pass'), area = one('.pass-stage'), rope = all('.cord path');
     let x=0, y=0, vx=0, vy=0, active=null, frame=0, last=0, moved=false;
-    let bounds = {x:40, y:26};
+    let bounds = {x:40, y:26}, ropeX=1, ropeY=1;
     function measure() {
+      ropeX = 300 / Math.max(1,area.clientWidth);
+      ropeY = 110 / Math.max(1,face.offsetTop+12);
       bounds.x = Math.max(6,(area.clientWidth - face.offsetWidth)/2 - 8);
       bounds.y = Math.max(8,Math.min(40,(area.clientHeight - face.offsetHeight)/2 - 6));
     }
     function render() {
       const angle = -3 + Math.max(-10,Math.min(10,-x*.09+vx*.005));
       face.style.transform = 'translate3d('+x+'px,'+y+'px,0) rotate('+angle+'deg)';
-      const endX=150+x*300/Math.max(1,area.clientWidth);
-      const endY=92+y*110/Math.max(1,face.offsetTop + 12);
+      const endX=150+x*ropeX;
+      const endY=92+y*ropeY;
       const d='M150 6 Q'+(144+(endX-150)*.26)+' '+(endY*.78)+' '+endX+' '+endY;
       for(const path of rope) path.setAttribute('d',d);
     }
@@ -208,7 +210,12 @@
       render();release();
     });
     measure();render();
-    window.addEventListener('resize',()=>{measure();render()});
+    const layoutPass=()=>{measure();render()};
+    if ('ResizeObserver' in window) {
+      const observer=new ResizeObserver(layoutPass);
+      observer.observe(area);
+      observer.observe(face);
+    } else window.addEventListener('resize',layoutPass);
   }
 
   // A small supervised nearest-neighbour classifier, trained entirely in memory

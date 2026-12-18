@@ -77,7 +77,7 @@ h1 span { color:var(--honey);letter-spacing:-.072em }
 .ticker { position:relative; overflow:hidden; padding:1.35rem 0; margin-block:-.8rem; user-select:none }
 .band { background:var(--sun);color:var(--black);transform:rotate(-1.35deg);margin-inline:-2rem; padding-block:1rem;overflow:hidden; box-shadow:0 0 0 1px #ff7958 }
 .ticker-track,.repeat,.repeat span { display:flex; align-items:center; width:max-content; flex-shrink:0 }
-.ticker-track { transform:translateX(var(--shift,0px));will-change:transform }
+.ticker-track { transform:translate3d(0,0,0) }
 .repeat { font:700 clamp(1rem,1.65vw,1.52rem)/1.1 var(--mono);letter-spacing:-.04em;text-transform:uppercase }
 .repeat span::after { content:""; width:1em; height:1em; background:var(--black);margin-inline:clamp(1.4rem,3vw,3.4rem);clip-path:polygon(41% 0,59% 0,59% 29%,80% 8%,93% 21%,71% 42%,100% 42%,100% 60%,71% 60%,92% 80%,79% 93%,59% 72%,59% 100%,41% 100%,41% 72%,20% 93%,7% 80%,29% 60%,0 60%,0 42%,29% 42%,7% 21%,20% 8%,41% 29%) }
 /* Project stories and working examples */
@@ -298,7 +298,23 @@ html:has(dialog[open]) { overflow:hidden }
 .print-scene.scroll-ready::after { content:"";display:block;height:clamp(19rem,52vh,34rem);height:clamp(19rem,52svh,34rem) }
 .scroll-ready .hero { position:sticky; top:var(--pin,var(--head));padding-block:clamp(1.65rem,2.65vw,3.5rem) clamp(1.8rem,3.2vw,3.6rem) }
 .scroll-ready .portrait { width:min(100%,max(24rem,100svh - var(--head) - 8rem)); margin-inline:auto }
-.paper-lip { opacity:var(--edge-opacity,1);pointer-events:none }
+/* Composite tightly cropped paper layers. Only transforms and opacity move. */
+.portrait { position:relative;aspect-ratio:1;pointer-events:none }
+.print-layers,.print-source,.paper-pieces,.tear-line { position:absolute;inset:0 }
+.print-source,.print-tile svg { display:block;width:100%;height:100% }
+.print-tile { position:absolute }
+.print-layers,.print-tile { will-change:transform }
+.tear-line { will-change:opacity }
+.screen-measure { position:absolute;visibility:hidden;pointer-events:none;width:1px;height:100vh;height:100svh;top:0 }
+.scrubber { contain:layout }
+@media (max-width:51rem), (pointer:coarse) {
+  body::after,.story::after { content:none }
+  .portrait,.steam,.hello path,.intro,.print-action:not(.complete) .scroll-mouse path { animation:none!important }
+  .scroll-ready .hero { overflow:clip;overflow-clip-margin:1rem }
+}
+@media (prefers-reduced-motion:reduce) {
+  .print-layers,.print-tile,.tear-line { will-change:auto }
+}
 .assembly-controls { display:flex; align-items:center; justify-content:center;gap:1rem; height:2.85rem; margin-top:.25rem }
 .print-action { display:flex; gap:.58rem;align-items:center; justify-content:center; min-height:2.75rem; color:var(--muted);font:500 .94rem/1.2 var(--mono);letter-spacing:-.035em }
 .print-action:hover,.scroll-mouse { color:var(--honey) }
@@ -539,3 +555,5 @@ html:has(dialog[open]) { overflow:hidden }
   .hero-actions .primary {padding-inline:.64rem}
   .hero-actions .download .icon {display:none}
 }
+
+@media (pointer:coarse) { .pass {touch-action:pan-y pinch-zoom} }
