@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shantanu Marjive, a Java backend developer in Pune. Explore the REST APIs, authentication, and MySQL features behind AltLeads CRM and PharmaPulse.">
+  <meta name="theme-color" content="#1b1b19">
+  <title>Shantanu Marjive · Java Backend Developer</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+  <script src="interactions.js" defer></script>
+</head>
+<body>
+<svg class="definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3.5 6 7.4 5.7q1.1.9 2.2 0L20.5 6"/></symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M4 2h16q2 0 2 2v16q0 2-2 2H4q-2 0-2-2V4q0-2 2-2Zm1.5 7.6v9h2.8v-9H5.5Zm1.4-4.5a1.65 1.65 0 1 0 0 3.3 1.65 1.65 0 0 0 0-3.3Zm3.3 4.5v9H13v-4.5c0-1.3.3-2.3 1.7-2.3 1.4 0 1.5 1.2 1.5 2.4v4.4H19v-5c0-2.5-.6-4.2-3.4-4.2-1.4 0-2.3.7-2.7 1.5V9.6Z"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M16 5V4a1 1 0 0 0-1-1H6a3 3 0 0 0-3 3v9q0 1 1 1h1"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="database" viewBox="0 0 24 24"><ellipse cx="12" cy="5.4" rx="8.8" ry="3.5"/><path d="M3.2 5.4v13.2a8.8 3.5 0 0 0 17.6 0V5.4M3.2 12a8.8 3.5 0 0 0 17.6 0"/></symbol>
+    <symbol id="layers" viewBox="0 0 24 24"><path d="M12 2 2 7l10 5 10-5-10-5ZM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+    <symbol id="monitor" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2.2"/><path d="M12 17v4m-5 0h10"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.75"/></symbol>
+    <symbol id="chat" viewBox="0 0 24 24"><path d="M5 17Q1 14 2.5 8.5T12 3q9 0 9.5 8t-10 8L5 22Z"/><path d="M8 9v1m7-1v1m-6 3q2.5 2.5 5 0"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M12 .9C5.8.9.8 6 .8 12.2a11.3 11.3 0 0 0 7.7 10.7c.55.1.76-.24.76-.54v-2.1c-3.13.68-3.79-1.32-3.79-1.32-.51-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.17 1.72 1.17 1.01 1.74 2.64 1.24 3.29.95.1-.74.4-1.24.72-1.52-2.5-.29-5.13-1.26-5.13-5.59 0-1.23.43-2.24 1.15-3.03-.11-.28-.5-1.43.11-2.99 0 0 .94-.3 3.09 1.16a10.9 10.9 0 0 1 5.6 0c2.15-1.46 3.09-1.16 3.09-1.16.61 1.56.22 2.71.11 2.99.72.79 1.15 1.8 1.15 3.03 0 4.34-2.64 5.29-5.15 5.57.41.36.77 1.05.77 2.12v3.05c0 .3.2.65.77.54a11.31 11.31 0 0 0 7.7-10.7C23.2 6 18.2.9 12 .9Z"/>
+    </symbol>
+  </defs>
+</svg>
+<a class="skip" href="#home">Skip to content</a>
+<header class="topbar">
+  <div class="wrap header-row">
+    <a href="#home" class="brand" aria-label="Shantanu Marjive home">
+      <svg viewBox="0 0 99 72" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M43 9C19 10 1 26 5 44C10 65 48 67 73 56C103 44 96 5 55 8C35 9 25 18 20 20" stroke="#ed593b" stroke-width="2.6"/>
+        <path d="M40 25C42 13 10 27 22 34C31 40 46 33 38 45C32 54 15 54 19 46M45 49 51 20 57 40 71 17 72 45" stroke="#ffca47" stroke-width="4.4"/>
+      </svg>
+    </a>
+    <nav id="navigation" aria-label="Main">
+      <a href="#projects">Work</a><a href="#about">About</a><a href="#skills">Toolkit</a>
+    </nav>
+    <div class="actions">
+      <button class="ask-open button" type="button" data-dialog="assistant" aria-haspopup="dialog" aria-label="Ask Shantanu"><svg class="icon" aria-hidden="true"><use href="#chat"/></svg><span>Ask<span class="long-label"> Shantanu</span></span></button>
+      <a href="#contact" class="button talk"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Let’s talk</a>
+      <button class="menu" type="button" aria-label="Open menu" aria-controls="navigation" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="print-scene" id="home" aria-label="Introduction">
+   <div class="hero wrap">
+    <div class="intro">
+      <svg viewBox="0 0 188 65" class="hello" role="img" aria-label="Hey, I’m" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M13 10Q9 28 6 45M32 9 25 46M5 29Q17 24 35 24M38 37C50 37 59 22 48 24C38 25 32 47 48 43Q53 42 60 34M63 22C59 36 59 48 76 25C76 40 67 66 57 59C51 54 68 47 85 38M89 41 84 52M111 16Q118 14 130 14M123 15 115 44M105 45 124 43M138 10 134 21M142 27 139 44Q155 14 153 30L152 43Q167 15 166 32C164 47 170 46 181 34"/>
+      </svg>
+      <h1>Shantanu<br><span>Marjive.</span></h1>
+      <p class="role">Java Backend Developer</p>
+      <p class="lead">I build Spring Boot APIs that help sales teams track deals and pharmacies keep tabs on stock.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="#projects">Explore my work</a>
+        <a class="download" href="Shantanu_Marjive_Resume.pdf" download="Shantanu_Marjive_Resume.pdf">Résumé<svg class="icon" aria-hidden="true"><use href="#download"/></svg></a>
+        <a class="github-link" data-source="profile" href="https://github.com/shantzanu" target="_blank" rel="noopener noreferrer" aria-label="Shantanu Marjive on GitHub"><svg class="icon" aria-hidden="true"><use href="#github"/></svg><span>GitHub</span></a>
+      </div>
+    </div>
+    <div class="visual">
+      <svg class="portrait" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 620" role="img" aria-label="Screen-printed portrait of Shantanu Marjive. Torn pieces fit together over a vermilion sun.">
+        <defs>
+          <pattern id="halftone" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(25)"><circle cx="3.5" cy="3.5" r="1.3" fill="#34170a"/></pattern>
+          <pattern id="crosshatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><path d="M1 0V8" stroke="#f5eacf" stroke-width="1.2"/></pattern>
+          <pattern id="flecks" width="130" height="145" patternUnits="userSpaceOnUse">
+            <path d="M13 12h4m35 3v3m12 11 7-2m15-14h1m-22 68 1 3m-52-1-2 1m15 6v2m8 41 2-1m12-20 1-1m36 11 4-1m0-65 2-1m10 24v3m4-55h2m-86 22v2m25 11v1m19-9h1m38 44 1 2m-69 5h3m67 23h3m4-77 1 3M1 119h2m4-60 3 2" fill="none" stroke="#180c04" stroke-width="1.4" stroke-linecap="round"/>
+          </pattern>
+          <path id="sun" d="M72 305C80 175 187 72 318 73Q357 72 400 87C494 117 569 204 565 326Q560 444 487 503C432 557 369 572 302 568C165 561 62 443 72 305Z"/>
+          <clipPath id="sun-clip"><use href="#sun"/></clipPath>
+          <g id="print-plate">
+        <g id="backdrop">
+          <path d="M133 467A238 238 0 0 1 400 103C496 134 557 232 529 339L485 460Z" fill="url(#crosshatch)" transform="translate(-36 -28)"/>
+          <use href="#sun" fill="#f35935"/>
+          <g clip-path="url(#sun-clip)">
+            <circle cx="530" cy="423" r="214" fill="url(#halftone)" opacity=".38"/>
+            <path d="M53 179Q265 155 446 477L62 519Z" fill="url(#halftone)" opacity=".21"/>
+            <path d="M48 338Q256 198 587 318M49 354Q284 222 580 338" fill="none" stroke="#ffcfa2" opacity=".46" stroke-width="1.4"/>
+            <use href="#sun" fill="url(#flecks)" opacity=".45"/>
+          </g>
+          <path d="M110 443Q53 352 91 218C143 69 308 28 419 84M491 127Q594 222 574 349Q568 391 546 426M520 447Q458 577 276 574" stroke="#f15c39" stroke-width="2.4" fill="none"/>
+          <g transform="rotate(-22 310 310)" stroke="#f4e8cf" fill="none" stroke-linecap="round">
+            <path d="M80 247C-37 290-9 361 225 385C472 405 677 344 552 266L531 256" stroke-width="2.8"/>
+            <path d="M55 274C7 317 72 355 186 369M450 378Q574 362 591 323" stroke-width="1.6"/>
+          </g>
+        </g>
+            <image href="shantanu-print.webp" x="109" y="28" width="405" height="540" preserveAspectRatio="xMidYMid meet"/>
+          </g>
+          <path id="edge-upper-left" d="M-20,-20 189,-20 191.1,-12.9 192.8,-5.8 188.4,1.3 188.8,8.4 195.1,15.5 191.6,22.6 191.3,29.7 193.4,36.7 193.9,43.8 195.1,50.9 194.4,58.0 194.0,65.1 195.2,72.2 192.3,79.3 193.4,86.4 195.8,93.5 194.9,100.6 194.2,107.7 191.5,114.8 196.4,121.9 191.4,129.0 196.2,136.0 192.8,143.1 195.3,150.2 196.9,157.3 196.7,164.4 194.3,171.5 196.1,178.6 198.1,185.7 198.1,192.8 197.7,199.9 198.4,207.0 202.5,214.1 202.0,221.2 202.0,228.3 199.8,235.3 204.3,242.4 205.8,249.5 204.4,256.6 203.0,263.7 204.3,270.8 203.8,277.9 203,285 196.0,282.8 189.1,284.8 182.1,281.3 175.1,285.3 168.2,280.3 161.2,280.9 154.2,281.6 147.2,281.1 140.3,277.9 133.3,277.0 126.3,274.7 119.4,275.1 112.4,270.1 105.4,271.4 98.5,269.8 91.5,268.0 84.5,266.9 77.6,263.8 70.6,266.4 63.6,265.2 56.7,265.8 49.7,264.5 42.7,266.7 35.8,264.8 28.8,264.0 21.8,260.8 14.8,261.0 7.9,263.0 0.9,258.3 -6.1,255.9 -13.0,255.8 -20,255Z"/>
+          <clipPath id="cut-upper-left"><use href="#edge-upper-left"/></clipPath>
+          <path id="edge-upper-right" d="M438,-20 640,-20 640,226 633.0,225.1 625.9,229.7 618.9,233.4 611.9,229.8 604.9,235.2 597.8,232.3 590.8,234.8 583.8,238.5 576.7,235.8 569.7,238.7 562.7,235.8 555.7,241.0 548.6,239.3 541.6,237.3 534.6,238.8 527.5,241.5 520.5,244.3 513.5,244.1 506.5,247.7 499.4,243.9 492.4,247.2 485.4,246.8 478.3,252.8 471.3,253.8 464.3,256.8 457.3,252.5 450.2,259.1 443.2,256.1 436.2,257.7 429.1,258.0 422.1,260.3 415.1,263.7 408.1,261.9 401.0,263.8 394,264 393.8,257.1 394.6,250.1 399.3,243.2 400.2,236.3 401.8,229.4 401.4,222.4 403.0,215.5 406.6,208.6 407.1,201.7 404.7,194.7 405.5,187.8 405.1,180.9 409.6,174.0 406.2,167.0 410.6,160.1 412.9,153.2 413.0,146.2 411.1,139.3 414.5,132.4 411.5,125.5 416.3,118.5 414.1,111.6 418.2,104.7 415.8,97.8 419.9,90.8 423.8,83.9 421.2,77.0 422.0,70.0 425.4,63.1 424.4,56.2 426.2,49.3 430.8,42.3 434.0,35.4 435.0,28.5 435.1,21.6 433.9,14.6 436.8,7.7 437.3,0.8 438.2,-6.1 437.2,-13.1Z"/>
+          <clipPath id="cut-upper-right"><use href="#edge-upper-right"/></clipPath>
+          <path id="edge-middle-left" d="M-20,255 -13.0,255.8 -6.1,255.9 0.9,258.3 7.9,263.0 14.8,261.0 21.8,260.8 28.8,264.0 35.8,264.8 42.7,266.7 49.7,264.5 56.7,265.8 63.6,265.2 70.6,266.4 77.6,263.8 84.5,266.9 91.5,268.0 98.5,269.8 105.4,271.4 112.4,270.1 119.4,275.1 126.3,274.7 133.3,277.0 140.3,277.9 147.2,281.1 154.2,281.6 161.2,280.9 168.2,280.3 175.1,285.3 182.1,281.3 189.1,284.8 196.0,282.8 203,285 199.8,292.0 199.3,299.0 201.0,306.0 196.2,313.0 198.6,320.0 195.5,327.0 192.4,334.0 188.4,341.0 188.5,348.0 183.5,355.0 184.3,362.0 182.1,369.0 182.0,376.0 184.0,383.0 178.5,390.0 180.2,397.0 178.3,404.0 172.1,411.0 172,418 164.9,418.8 157.8,420.9 150.7,421.9 143.6,423.0 136.4,424.9 129.3,426.3 122.2,424.8 115.1,425.7 108.0,424.4 100.9,423.9 93.8,426.1 86.7,427.3 79.6,425.3 72.4,426.3 65.3,423.9 58.2,429.6 51.1,429.5 44.0,430.8 36.9,429.3 29.8,433.0 22.7,434.2 15.6,432.4 8.4,434.6 1.3,437.0 -5.8,437.4 -12.9,437.2 -20,436Z"/>
+          <clipPath id="cut-middle-left"><use href="#edge-middle-left"/></clipPath>
+          <path id="edge-middle-right" d="M394,264 401.0,263.8 408.1,261.9 415.1,263.7 422.1,260.3 429.1,258.0 436.2,257.7 443.2,256.1 450.2,259.1 457.3,252.5 464.3,256.8 471.3,253.8 478.3,252.8 485.4,246.8 492.4,247.2 499.4,243.9 506.5,247.7 513.5,244.1 520.5,244.3 527.5,241.5 534.6,238.8 541.6,237.3 548.6,239.3 555.7,241.0 562.7,235.8 569.7,238.7 576.7,235.8 583.8,238.5 590.8,234.8 597.8,232.3 604.9,235.2 611.9,229.8 618.9,233.4 625.9,229.7 633.0,225.1 640,226 640,443 632.8,444.4 625.7,442.8 618.5,445.3 611.3,442.3 604.2,444.0 597.0,438.6 589.8,439.8 582.7,436.6 575.5,434.7 568.3,433.9 561.2,433.8 554.0,432.2 546.8,433.3 539.7,432.1 532.5,429.4 525.3,431.5 518.2,429.4 511.0,431.4 503.8,429.1 496.7,427.7 489.5,427.7 482.3,432.0 475.2,429.8 468.0,429.3 460.8,428.7 453.7,427.4 446.5,424.5 439.3,426.8 432.2,425.3 425,423 423.6,416.1 426.0,409.2 422.0,402.3 419.7,395.3 421.7,388.4 419.5,381.5 417.2,374.6 411.2,367.7 411.4,360.8 409.0,353.9 407.0,347.0 406.1,340.0 404.7,333.1 405.2,326.2 401.7,319.3 404.4,312.4 406.0,305.5 402.2,298.6 400.1,291.7 400.8,284.7 397.1,277.8 398.4,270.9Z"/>
+          <clipPath id="cut-middle-right"><use href="#edge-middle-right"/></clipPath>
+          <path id="edge-lower-left" d="M-20,436 -12.9,437.2 -5.8,437.4 1.3,437.0 8.4,434.6 15.6,432.4 22.7,434.2 29.8,433.0 36.9,429.3 44.0,430.8 51.1,429.5 58.2,429.6 65.3,423.9 72.4,426.3 79.6,425.3 86.7,427.3 93.8,426.1 100.9,423.9 108.0,424.4 115.1,425.7 122.2,424.8 129.3,426.3 136.4,424.9 143.6,423.0 150.7,421.9 157.8,420.9 164.9,418.8 172,418 179.0,418.6 186.0,424.3 193.0,423.7 200.0,427.9 207.0,428.7 214.0,428.3 221.0,428.9 228.0,426.7 235.0,432.6 242.0,433.5 249.0,432.7 256.0,433.1 263.0,437.5 270.0,441.3 277.0,444.4 284.0,443.0 291.0,445.0 298.0,445.9 305.0,447.8 312,449 310.6,456.1 312.6,463.1 309.0,470.2 306.3,477.3 307.5,484.4 307.5,491.4 305.6,498.5 300.3,505.6 301.0,512.7 297.4,519.7 294.7,526.8 298.6,533.9 295.5,541.0 292.3,548.0 293.7,555.1 293.0,562.2 287.7,569.3 289.3,576.3 288.3,583.4 286.1,590.5 289.3,597.6 289.0,604.6 285.6,611.7 286.1,618.8 282.8,625.9 280.3,632.9 279,640 -20,640Z"/>
+          <clipPath id="cut-lower-left"><use href="#edge-lower-left"/></clipPath>
+          <path id="edge-lower-right" d="M312,449 319.1,448.8 326.1,445.6 333.2,448.6 340.2,446.2 347.3,441.0 354.4,439.5 361.4,434.5 368.5,432.6 375.6,431.7 382.6,433.2 389.7,429.8 396.8,433.5 403.8,427.1 410.9,426.1 417.9,423.2 425,423 432.2,425.3 439.3,426.8 446.5,424.5 453.7,427.4 460.8,428.7 468.0,429.3 475.2,429.8 482.3,432.0 489.5,427.7 496.7,427.7 503.8,429.1 511.0,431.4 518.2,429.4 525.3,431.5 532.5,429.4 539.7,432.1 546.8,433.3 554.0,432.2 561.2,433.8 568.3,433.9 575.5,434.7 582.7,436.6 589.8,439.8 597.0,438.6 604.2,444.0 611.3,442.3 618.5,445.3 625.7,442.8 632.8,444.4 640,443 640,640 279,640 280.3,632.9 282.8,625.9 286.1,618.8 285.6,611.7 289.0,604.6 289.3,597.6 286.1,590.5 288.3,583.4 289.3,576.3 287.7,569.3 293.0,562.2 293.7,555.1 292.3,548.0 295.5,541.0 298.6,533.9 294.7,526.8 297.4,519.7 301.0,512.7 300.3,505.6 305.6,498.5 307.5,491.4 307.5,484.4 306.3,477.3 309.0,470.2 312.6,463.1 310.6,456.1Z"/>
+          <clipPath id="cut-lower-right"><use href="#edge-lower-right"/></clipPath>
+          <path id="edge-center" d="M203,285 210.1,287.5 217.1,286.8 224.2,285.6 231.3,282.1 238.4,281.9 245.4,283.1 252.5,282.5 259.6,276.6 266.7,276.1 273.7,278.9 280.8,273.1 287.9,275.0 295.0,272.1 302.0,273.2 309.1,273.9 316.2,271.9 323.3,270.5 330.3,270.0 337.4,271.5 344.5,271.3 351.6,269.7 358.6,269.5 365.7,269.1 372.8,266.5 379.9,264.9 386.9,265.8 394,264 398.4,270.9 397.1,277.8 400.8,284.7 400.1,291.7 402.2,298.6 406.0,305.5 404.4,312.4 401.7,319.3 405.2,326.2 404.7,333.1 406.1,340.0 407.0,347.0 409.0,353.9 411.4,360.8 411.2,367.7 417.2,374.6 419.5,381.5 421.7,388.4 419.7,395.3 422.0,402.3 426.0,409.2 423.6,416.1 425,423 417.9,423.2 410.9,426.1 403.8,427.1 396.8,433.5 389.7,429.8 382.6,433.2 375.6,431.7 368.5,432.6 361.4,434.5 354.4,439.5 347.3,441.0 340.2,446.2 333.2,448.6 326.1,445.6 319.1,448.8 312,449 305.0,447.8 298.0,445.9 291.0,445.0 284.0,443.0 277.0,444.4 270.0,441.3 263.0,437.5 256.0,433.1 249.0,432.7 242.0,433.5 235.0,432.6 228.0,426.7 221.0,428.9 214.0,428.3 207.0,428.7 200.0,427.9 193.0,423.7 186.0,424.3 179.0,418.6 172,418 172.1,411.0 178.3,404.0 180.2,397.0 178.5,390.0 184.0,383.0 182.0,376.0 182.1,369.0 184.3,362.0 183.5,355.0 188.5,348.0 188.4,341.0 192.4,334.0 195.5,327.0 198.6,320.0 196.2,313.0 201.0,306.0 199.3,299.0 199.8,292.0Z"/>
+          <clipPath id="cut-center"><use href="#edge-center"/></clipPath>
+          <path id="edge-face" d="M189,-20 438,-20 437.2,-13.1 438.2,-6.1 437.3,0.8 436.8,7.7 433.9,14.6 435.1,21.6 435.0,28.5 434.0,35.4 430.8,42.3 426.2,49.3 424.4,56.2 425.4,63.1 422.0,70.0 421.2,77.0 423.8,83.9 419.9,90.8 415.8,97.8 418.2,104.7 414.1,111.6 416.3,118.5 411.5,125.5 414.5,132.4 411.1,139.3 413.0,146.2 412.9,153.2 410.6,160.1 406.2,167.0 409.6,174.0 405.1,180.9 405.5,187.8 404.7,194.7 407.1,201.7 406.6,208.6 403.0,215.5 401.4,222.4 401.8,229.4 400.2,236.3 399.3,243.2 394.6,250.1 393.8,257.1 394,264 386.9,265.8 379.9,264.9 372.8,266.5 365.7,269.1 358.6,269.5 351.6,269.7 344.5,271.3 337.4,271.5 330.3,270.0 323.3,270.5 316.2,271.9 309.1,273.9 302.0,273.2 295.0,272.1 287.9,275.0 280.8,273.1 273.7,278.9 266.7,276.1 259.6,276.6 252.5,282.5 245.4,283.1 238.4,281.9 231.3,282.1 224.2,285.6 217.1,286.8 210.1,287.5 203,285 203.8,277.9 204.3,270.8 203.0,263.7 204.4,256.6 205.8,249.5 204.3,242.4 199.8,235.3 202.0,228.3 202.0,221.2 202.5,214.1 198.4,207.0 197.7,199.9 198.1,192.8 198.1,185.7 196.1,178.6 194.3,171.5 196.7,164.4 196.9,157.3 195.3,150.2 192.8,143.1 196.2,136.0 191.4,129.0 196.4,121.9 191.5,114.8 194.2,107.7 194.9,100.6 195.8,93.5 193.4,86.4 192.3,79.3 195.2,72.2 194.0,65.1 194.4,58.0 195.1,50.9 193.9,43.8 193.4,36.7 191.3,29.7 191.6,22.6 195.1,15.5 188.8,8.4 188.4,1.3 192.8,-5.8 191.1,-12.9Z"/>
+          <clipPath id="cut-face"><use href="#edge-face"/></clipPath>
+        </defs>
+        <g class="print-board">
+          <use class="whole" href="#print-plate"/>
+          <g class="fragments" display="none">
+          <g class="scrap" data-flight="-40 -35 -9 133 180 0.12 0.78">
+            <use href="#print-plate" clip-path="url(#cut-upper-left)"/>
+            <use class="paper-lip" href="#edge-upper-left" clip-path="url(#sun-clip)" stroke="#ffedcb" fill="none" stroke-width="3.8" stroke-linejoin="round"/>
+          </g>
+          <g class="scrap" data-flight="45 -36 10 492 164 0.17 0.81">
+            <use href="#print-plate" clip-path="url(#cut-upper-right)"/>
+            <use class="paper-lip" href="#edge-upper-right" clip-path="url(#sun-clip)" stroke="#ffedcb" fill="none" stroke-width="3.8" stroke-linejoin="round"/>
+          </g>
+          <g class="scrap" data-flight="-46 7 6 132 353 0.07 0.71">
+            <use href="#print-plate" clip-path="url(#cut-middle-left)"/>
+            <use class="paper-lip" href="#edge-middle-left" clip-path="url(#sun-clip)" stroke="#ffedcb" fill="none" stroke-width="3.8" stroke-linejoin="round"/>
+          </g>
+          <g class="scrap" data-flight="43 12 -6 488 347 0.1 0.74">
+            <use href="#print-plate" clip-path="url(#cut-middle-right)"/>
+            <use class="paper-lip" href="#edge-middle-right" clip-path="url(#sun-clip)" stroke="#ffedcb" fill="none" stroke-width="3.8" stroke-linejoin="round"/>
+          </g>
+          <g class="scrap" data-flight="-34 53 -7 205 494 0.28 0.91">
+            <use href="#print-plate" clip-path="url(#cut-lower-left)"/>
+            <use class="paper-lip" href="#edge-lower-left" clip-path="url(#sun-clip)" stroke="#ffedcb" fill="none" stroke-width="3.8" stroke-linejoin="round"/>
+          </g>
+          <g class="scrap" data-flight="30 55 8 408 509 0.32 0.94">
+            <use href="#print-plate" clip-path="url(#cut-lower-right)"/>
+            <use class="paper-lip" href="#edge-lower-right" clip-path="url(#sun-clip)" stroke="#ffedcb" fill="none" stroke-width="3.8" stroke-linejoin="round"/>
+          </g>
+          <g class="scrap" data-flight="2 7 -4 310 349 0 0.61">
+            <use href="#print-plate" clip-path="url(#cut-center)"/>
+            <use class="paper-lip" href="#edge-center" clip-path="url(#sun-clip)" stroke="#ffedcb" fill="none" stroke-width="3.8" stroke-linejoin="round"/>
+          </g>
+          <g class="scrap" data-flight="-3 -25 4 310 153 0.02 0.67">
+            <use href="#print-plate" clip-path="url(#cut-face)"/>
+            <use class="paper-lip" href="#edge-face" clip-path="url(#sun-clip)" stroke="#ffedcb" fill="none" stroke-width="3.8" stroke-linejoin="round"/>
+          </g>
+          </g>
+        <g class="decal" data-flight="-10 -45 -16 87 140 .32 .87">
+        <g transform="translate(40 135) rotate(-13)" fill="none" stroke="#ffc534" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M28 1Q14 11 0 24L26 44M59 -5Q49 20 40 52M76 6L97 26L73 43"/>
+        </g>
+        </g>
+        <g class="decal" data-flight="-11 -39 26 515 119 .37 .91">
+        <g transform="translate(485 99) rotate(13)">
+          <path d="M0 51Q20 32 48 43Q77 53 83 23C87 0 48-4 50 20C52 46 114 26 104-4" fill="none" stroke="#f7eed7" stroke-width="3.4" stroke-linecap="round"/>
+          <path d="M102-1Q120 11 126-2M104-2Q86 2 88-12Q90-22 104-2Q103-24 115-20Q127-14 104-2" stroke="#ffc533" stroke-width="3.7" fill="none" stroke-linecap="round"/>
+        </g>
+        </g>
+        <g class="decal" data-flight="-37 32 22 122 499 .43 .98">
+        <g transform="translate(46 433) rotate(-13 72 68)">
+          <g class="steam" stroke="#f5e9d0" stroke-linecap="round" fill="none" stroke-width="4"><path d="M43 17C24-3 65-12 43-36M68 11C55-6 81-9 71-23"/></g>
+          <g stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 109Q-7 116 4 131Q64 152 128 127Q138 120 125 108Q171 90 148 46Q137 27 112 36Q101 16 46 24Q-8 22 3 69Q6 93 17 109Z" stroke="#1b1916" fill="#1b1916" stroke-width="9" transform="translate(4 6)"/>
+            <path d="M17 109Q-7 116 4 131Q64 152 128 127Q138 120 125 108Q171 90 148 46Q137 27 112 36Q101 16 46 24Q-8 22 3 69Q6 93 17 109Z" stroke="#fff1d5" fill="#fff1d5" stroke-width="9"/>
+            <g stroke="#201e1a" stroke-width="4">
+              <ellipse cx="65" cy="119" rx="63" ry="13" fill="#ffbf36"/>
+              <path d="M107 45C158 21 165 101 101 105L97 90Q139 82 130 63Q126 55 107 64Z" fill="#ffbf36"/>
+              <path d="M7 47Q9 127 59 121Q113 124 111 46" fill="#fff1d6"/>
+              <ellipse cx="59" cy="46" rx="52" ry="16" fill="#fff1d6"/>
+              <path d="M16 51Q53 31 102 51Q61 70 16 51" fill="#24201a"/>
+              <path d="M38 91Q53 108 72 89" fill="none"/>
+            </g>
+            <g fill="#201e1a"><ellipse cx="39" cy="79" rx="4" ry="6"/><ellipse cx="69" cy="78" rx="4" ry="6"/></g>
+            <path d="M27 87h4m47-1h5" stroke="#f35834" stroke-width="5"/>
+          </g>
+        </g>
+        </g>
+        <g class="decal" data-flight="27 29 -12 452 523 .48 1">
+        <g transform="translate(363 521) rotate(-7)">
+          <path fill="#141410" d="M0 7h207l-4 10 6 8-4 11 7 6-6 6 4 15H-3l6-10-5-12 6-11-6-8 5-6Z"/>
+          <path fill="#ffc236" d="M-6 0H201l-4 10 6 8-4 11 7 6-6 6 4 15H-9l6-10-5-12 6-11-6-8 5-6Z"/>
+          <path d="M30 41S19 30 19 24a11 11 0 1 1 22 0c0 6-11 17-11 17Z" fill="none" stroke="#201e17" stroke-width="3.5"/>
+          <circle cx="30" cy="24" r="4.1" fill="#201e17"/>
+          <text x="51" y="35" fill="#191912" font-family="Courier New,monospace" font-weight="bold" font-size="22" letter-spacing="-1.1">Pune, India</text>
+        </g>
+        </g>
+        </g>
+      </svg>
+      <div class="assembly-controls" hidden>
+        <button type="button" class="print-action" aria-label="Scroll to assemble the portrait">
+          <svg viewBox="0 0 20 26" width="17" height="22" class="scroll-mouse" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7">
+            <rect x="2" y="1.5" width="16" height="23" rx="8"/>
+            <path d="M10 7v3" stroke-linecap="round"/>
+          </svg>
+          <span class="print-caption">Scroll to assemble</span>
+        </button>
+        <input class="scrubber" type="range" min="0" max="100" step="1" value="0" aria-label="Portrait assembly" aria-valuetext="Pieces apart">
+      </div>
+    </div>
+   </div>
+  </section>
+  <div class="ticker" aria-hidden="true">
+    <div class="band"><div class="ticker-track">
+      <div class="repeat"><span>Java</span><span>Spring Boot</span><span>MySQL</span><span>REST APIs</span><span>Hibernate</span><span>Spring Security</span><span>Git</span></div>
+    </div></div>
+  </div>
+  <section id="projects" class="wrap work block">
+    <h2>Selected work<span>.</span></h2>
+    <article class="project sales">
+      <div class="project-copy">
+        <div class="category">Sales management</div>
+        <h3>AltLeads CRM</h3>
+        <p>I built services for managing leads, booking meetings, and tracking deals. Web, Android, and iOS clients get consistent error responses from the same REST APIs.</p>
+        <p class="task">Who can close a deal? Try the same update with two different roles.</p>
+        <div class="project-actions">
+          <a class="lab-link" href="#playground" data-api="deals" aria-label="Try the AltLeads CRM API">Try the API</a>
+          <button type="button" class="case" data-dialog="crm" aria-haspopup="dialog" aria-label="Read the AltLeads CRM case study">Case study <svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+        </div>
+      </div>
+      <div class="demo-page">
+        <div class="demo-top">
+          <svg class="icon" aria-hidden="true"><use href="#layers"/></svg><h4>Deal permissions</h4><small>Demo</small>
+        </div>
+        <div class="demo-body">
+          <div class="line"><strong>Studio North</strong><span id="stage">Proposal</span></div>
+          <fieldset>
+            <legend>Act as</legend>
+            <div class="options">
+              <label><input type="radio" name="role" value="viewer" checked><span>Viewer</span></label>
+              <label><input type="radio" name="role" value="manager"><span>Manager</span></label>
+            </div>
+          </fieldset>
+          <div class="deal-actions">
+            <button type="button" id="close-deal">Mark as won</button>
+            <button type="button" id="reset-deal">Reset</button>
+          </div>
+          <output id="deal-result" class="result" aria-live="polite">Choose a role and try the update.</output>
+        </div>
+      </div>
+    </article>
+    <article class="project pharmacy">
+      <div class="project-copy">
+        <div class="category">Pharmacy inventory</div>
+        <h3>PharmaPulse</h3>
+        <p>I automated stock updates and expiry alerts, then built billing, sales reports, and supplier records so staff could follow a purchase through to a sale.</p>
+        <p class="task">Which batches need attention? Change the alert window to find out.</p>
+        <div class="project-actions">
+          <a class="lab-link" href="#playground" data-api="stock" aria-label="Try the PharmaPulse API">Try the API</a>
+          <button type="button" class="case" data-dialog="pharma" aria-haspopup="dialog" aria-label="Read the PharmaPulse case study">Case study <svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+        </div>
+      </div>
+      <div class="demo-page">
+        <div class="demo-top">
+          <svg class="icon" aria-hidden="true"><use href="#database"/></svg><h4>Expiry alerts</h4><small>Demo</small>
+        </div>
+        <div class="demo-body">
+          <fieldset>
+            <legend>Flag batches expiring within</legend>
+            <div class="options">
+              <label><input type="radio" name="window" value="7"><span>7 days</span></label>
+              <label><input type="radio" name="window" value="30" checked><span>30 days</span></label>
+              <label><input type="radio" name="window" value="90"><span>90 days</span></label>
+            </div>
+          </fieldset>
+          <ul class="batches">
+            <li data-days="5"><span>Batch AX-21</span><b>5 days left</b><em>Alert</em></li>
+            <li data-days="24"><span>Batch RM-03</span><b>24 days left</b><em>Alert</em></li>
+            <li data-days="63"><span>Batch HL-17</span><b>63 days left</b><em>OK</em></li>
+          </ul>
+          <output id="expiry-result" class="result" aria-live="polite">2 of 3 batches flagged.</output>
+        </div>
+      </div>
+    </article>
+    <section class="lab" id="playground" aria-labelledby="lab-title">
+      <div class="lab-intro">
+        <div>
+          <h3 id="lab-title" tabindex="-1">API playground<span>.</span></h3>
+          <p>Edit a sample request and follow it through the system. These simulations run locally.</p>
+        </div>
+        <div class="mode-group" role="group" aria-label="Choose a project">
+          <button type="button" data-demo="deals" aria-pressed="true">AltLeads CRM</button>
+          <button type="button" data-demo="stock" aria-pressed="false">PharmaPulse</button>
+        </div>
+      </div>
+      <div class="trace" aria-label="Illustrative request path">
+        <div class="stations" role="group" aria-label="Explore the architecture">
+          <button type="button" data-layer="0" aria-pressed="true">
+            <svg class="icon" aria-hidden="true"><use href="#monitor"/></svg>
+            <span id="client-name">React.js</span>
+          </button>
+          <div class="rail" aria-hidden="true"><i></i></div>
+          <button type="button" data-layer="1" aria-pressed="false">
+            <svg class="icon" aria-hidden="true"><use href="#layers"/></svg>
+            <span>Spring Boot</span>
+          </button>
+          <div class="rail" aria-hidden="true"><i></i></div>
+          <button type="button" data-layer="2" aria-pressed="false">
+            <svg class="icon" aria-hidden="true"><use href="#database"/></svg>
+            <span>MySQL</span>
+          </button>
+        </div>
+        <p id="trace-note" aria-live="polite">The sales app sends a proposed change to the deal’s stage.</p>
+      </div>
+      <div class="console">
+        <form id="sample-request" novalidate>
+          <div class="lab-line"><h4>Request</h4><button type="button" id="restore-example">Reset</button></div>
+          <div class="endpoint"><strong id="method">PATCH</strong><code id="resource">/api/deals/42</code></div>
+          <div id="deal-fields">
+            <label class="role-select" for="api-role">Role
+              <select id="api-role">
+                <option value="viewer">Viewer</option><option value="manager">Manager</option>
+              </select>
+              <svg class="icon" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </label>
+            <label for="api-payload">JSON body</label>
+            <textarea id="api-payload" maxlength="512" rows="3" spellcheck="false" aria-describedby="allowed-stages">{
+  "stage": "WON"
+}</textarea>
+            <small id="allowed-stages">Allowed stages are OPEN, WON and LOST.</small>
+          </div>
+          <div id="stock-fields" hidden>
+            <label for="api-days">Days to expiry</label>
+            <input id="api-days" type="number" min="1" max="90" value="30" step="1" inputmode="numeric" aria-describedby="allowed-days">
+            <small id="allowed-days">Enter a whole number from 1 to 90. The response includes batches expiring on the last day.</small>
+          </div>
+          <button type="submit" class="run">Send request</button>
+        </form>
+        <section class="reply" aria-labelledby="response-title">
+          <div class="lab-line"><h4 id="response-title">Response</h4><span class="status" id="http-status">Ready</span></div>
+          <pre tabindex="0" id="json-result" aria-label="Sample API response">Send a request to see the response here.</pre>
+          <p id="result-tip" role="status">Try the viewer role first, then send the same request as a manager.</p>
+        </section>
+      </div>
+    </section>
+  </section>
+  <section class="story" id="about">
+    <div class="wrap block bio">
+      <div class="bio-intro">
+        <h2>About me<span>.</span></h2>
+        <p>I’m a Java developer based in Pune. At S2P Tech Solution, I spent six months working on the services behind student records and fee payments.</p>
+        <p>The questions I like working through are practical ones. Who can see a record? What changes when a payment arrives? What should the app show if the request fails?</p>
+        <div class="pass-stage">
+          <div class="pass-loops" aria-hidden="true">
+            <svg class="cord" viewBox="0 0 300 110" preserveAspectRatio="none">
+              <path class="cord-outline" d="M150 6Q154 51 150 92"/>
+              <path class="cord-fill" d="M150 6Q154 51 150 92"/>
+              <path class="cord-thread" d="M150 6Q154 51 150 92"/>
+            </svg>
+          </div>
+          <button type="button" class="pass" aria-pressed="false" aria-label="Shantanu Marjive, Java Backend Developer, Pune. Flip to see what I’m learning." aria-describedby="pass-help">
+            <span class="pass-spin">
+              <span class="pass-side pass-front">
+                <span class="pass-head">Developer pass</span>
+                <span class="pass-row">
+                  <svg class="pass-pic" viewBox="56 0 508 509" aria-hidden="true"><use href="#print-plate"/></svg>
+                  <span class="pass-name">Shantanu<br>Marjive<small>Java Backend<br>Developer</small></span>
+                </span>
+                <span class="pass-stub">
+                  <span><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>Pune, India</span><span class="barcode" aria-hidden="true"></span>
+                </span>
+              </span>
+              <span class="pass-side pass-back" aria-hidden="true">
+                <span class="pass-head">On my desk</span>
+                <span class="pass-bio"><strong>What I’m learning</strong>Spring AI, tool calling, and how to get structured JSON back from an AI agent.</span>
+                <span class="pass-stub"><span>Java · Spring · SQL</span><span class="barcode" aria-hidden="true"></span></span>
+              </span>
+            </span>
+          </button>
+        </div>
+        <p class="pass-help" id="pass-help">Drag the pass or tap to flip it.</p>
+      </div>
+      <div class="history">
+        <h3>Experience</h3>
+        <h4>Java Backend Intern</h4>
+        <p>S2P Tech Solution, Nagpur</p>
+        <p class="date">March – August 2025</p>
+        <details>
+          <summary>What I worked on <svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary>
+          <ul class="points">
+            <li>Built Spring Boot APIs for student records and fees, keeping business logic in services and data access in repositories.</li>
+            <li>Designed MySQL schemas, mapped entities with JPA, and optimized SQL queries.</li>
+            <li>Set up authentication and role-based permissions with Spring Security.</li>
+            <li>Reviewed code and debugged backend issues during Agile sprints.</li>
+          </ul>
+        </details>
+        <h3>Education</h3>
+        <h4>Master of Computer Applications</h4>
+        <p>G H Raisoni University, Amravati · CGPA 7.43</p>
+        <h4>Bachelor of Computer Applications</h4>
+        <p>Kamla Nehru Mahavidyalaya, Nagpur · CGPA 7.35</p>
+      </div>
+    </div>
+  </section>
+  <section class="wrap block skills" id="skills">
+    <h2>My toolkit<span>.</span></h2>
+    <div class="toolbox">
+      <div class="keys" role="group" aria-label="Choose a technology">
+        <button type="button" data-skill="java" aria-pressed="true">Java</button>
+        <button type="button" data-skill="spring" aria-pressed="false">Spring Boot</button>
+        <button type="button" data-skill="sql" aria-pressed="false">MySQL</button>
+        <button type="button" data-skill="secure" aria-pressed="false">Spring Security</button>
+        <button type="button" data-skill="web" aria-pressed="false">Web &amp; cloud</button>
+        <button type="button" data-skill="tools" aria-pressed="false">Dev tools</button>
+        <button type="button" data-skill="ai" aria-pressed="false">AI</button>
+      </div>
+      <div class="tool-notes" aria-live="polite">
+        <div id="note-java"><h3>Java</h3><p>I used Java 17 to build the services behind AltLeads CRM, from lead management to scheduling meetings.</p><small>Core Java · Versions 8, 11, 17</small></div>
+        <div id="note-spring" hidden><h3>Spring Boot</h3><p>For student records and fees, I kept the rules for handling a request in the service layer and database access in the repository.</p><small>Spring Boot · Spring MVC · REST APIs</small></div>
+        <div id="note-sql" hidden><h3>MySQL</h3><p>I designed relational schemas, mapped Java objects to database tables, and optimized queries during my internship.</p><small>SQL · MySQL · Hibernate · Spring Data JPA</small></div>
+        <div id="note-secure" hidden><h3>Spring Security</h3><p>I used Spring Security to authenticate users and check their roles before allowing access to protected operations.</p><small>Authentication · Role-based access control</small></div>
+        <div id="note-web" hidden><h3>Web &amp; cloud</h3><p>My backend work connects to a React.js client in AltLeads CRM and an Angular client in PharmaPulse.</p><small>JavaScript · React.js · Angular · AWS</small></div>
+        <div id="note-tools" hidden><h3>Developer tools</h3><p>I use Git for version control, Maven to build Java projects, and Postman to check how my APIs respond.</p><small>Eclipse · VS Code · Agile · SDLC · Code reviews</small></div>
+        <div id="note-ai" hidden><h3>Currently exploring AI</h3><p>I’m learning how to use Spring AI to give an agent tools, write prompts, and return structured JSON that a Java service can read.</p><small>Agentic AI · Prompt engineering · Tool calling</small></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer id="contact">
+  <div class="wrap">
+    <div class="contact-body">
+      <div>
+        <h2>Let’s talk<span>.</span></h2>
+        <p>Have a Java backend role or a project in mind?</p>
+      </div>
+      <div class="contact-links">
+        <div class="email">
+          <a href="mailto:shantanumarjive.ind@gmail.com">shantanumarjive.ind@gmail.com</a>
+          <button type="button" id="copy-email" aria-label="Copy email address" title="Copy email address"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg></button>
+          <span class="notice" role="status"></span>
+        </div>
+        <div class="socials"><a class="network" href="https://www.linkedin.com/in/shantanu35/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
+          <a class="network repo" data-source="profile" href="https://github.com/shantzanu" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile for @shantzanu"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+        </div>
+      </div>
+    </div>
+    <div class="end"><span>© Shantanu Marjive</span><a href="#home">Back to top</a></div>
+  </div>
+</footer>
+
+<dialog id="crm" aria-labelledby="crm-name">
+  <div class="detail">
+    <button type="button" class="close" aria-label="Close details"><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button>
+    <h2 id="crm-name">AltLeads CRM</h2>
+    <p>Sales teams need the same lead and deal information whether they’re working at a desk or using a phone.</p>
+    <h3>What I built</h3>
+    <ul class="points">
+      <li>Backend services for managing leads, scheduling meetings, and tracking deals.</li>
+      <li>REST APIs with consistent error responses for web, Android, and iOS clients.</li>
+      <li>Login authentication and role-based permissions for CRM users.</li>
+    </ul>
+    <h3>Why the role check matters</h3>
+    <p>Signing in tells the service who made the request. The service still has to decide whether that person may change the deal. The demo illustrates both outcomes.</p>
+    <h3>Project stack</h3>
+    <p>Java 17, Spring Boot, MySQL, REST APIs, React.js, and AWS</p>
+    <small>The demo models one possible permission rule. The roles, deal, and response codes are illustrative.</small>
+  </div>
+</dialog>
+<dialog id="pharma" aria-labelledby="pharma-name">
+  <div class="detail">
+    <button type="button" class="close" aria-label="Close details"><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button>
+    <h2 id="pharma-name">PharmaPulse</h2>
+    <p>Pharmacies need to know which medicines are in stock, which batches are nearing expiry, and what they’ve ordered from suppliers.</p>
+    <h3>What I built</h3>
+    <ul class="points">
+      <li>Automated stock updates and expiry alerts so staff can identify medicines that need attention.</li>
+      <li>Billing and invoicing tools with sales and purchase reports for tracking transactions.</li>
+      <li>A supplier module for vendor details, purchase orders, and procurement records.</li>
+    </ul>
+    <h3>Why the alert window matters</h3>
+    <p>A short window highlights urgent batches. A wider one gives staff more time to plan. In the demo, a batch is flagged when its remaining days fall within the selected window.</p>
+    <h3>Project stack</h3>
+    <p>Java, Spring Boot, Angular, MySQL, and REST APIs</p>
+    <a class="repo pharma-repo" data-source="stock" href="https://github.com/shantzanu/Pharma-Pulse" target="_blank" rel="noopener noreferrer" aria-label="Pharma-Pulse repository on GitHub"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>GitHub repository</a>
+    <small>The demo uses fictional batches and example alert windows.</small>
+  </div>
+</dialog>
+<dialog id="assistant" aria-labelledby="ask-title">
+  <div class="qa-top">
+    <h2 id="ask-title">Ask Shantanu<span>.</span></h2>
+    <button type="button" class="close" aria-label="Close assistant"><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button>
+    <p>Answers from my résumé and projects. Questions stay on this device.</p>
+  </div>
+  <div class="qa-log" role="log" aria-label="Questions and answers" aria-live="polite">
+    <p class="answer">What would you like to know about my work?</p>
+  </div>
+  <div class="qa-bottom">
+    <div class="quick-asks" aria-label="Suggested questions">
+      <button type="button">What have you built?</button>
+      <button type="button">Internship</button>
+      <button type="button">Java skills</button>
+    </div>
+    <form id="ask-form">
+      <label for="ask-input" class="visually-hidden">Your question</label>
+      <input id="ask-input" type="text" maxlength="260" autocomplete="off" placeholder="Ask about my experience…" required>
+      <button type="submit">Ask</button>
+    </form>
+    <div class="qa-bottom-line"><small>On-device question matching</small><button type="button" id="clear-qa">Clear chat</button></div>
+  </div>
+</dialog>
+</body>
+</html>
